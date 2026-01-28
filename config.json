@@ -1,0 +1,38 @@
+{
+  "baseUrl": "https://fortuna.fyi",
+  "apiUrl": "https://api.fortuna.fyi",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "faucetUrl": "https://faucet.solana.com",
+  "endpoints": {
+    "markets": "/api/markets",
+    "user": "/api/user",
+    "leaderboard": "/leaderboard",
+    "profile": "/profile",
+    "create": "/create"
+  },
+  "headers": {
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache",
+    "Connection": "keep-alive"
+  },
+  "delays": {
+    "minActionDelay": 3000,
+    "maxActionDelay": 8000,
+    "minThinkingTime": 500,
+    "maxThinkingTime": 2000,
+    "sessionCooldown": 1800000,
+    "dailyResetHour": 0
+  },
+  "limits": {
+    "actionsPerSession": 10,
+    "maxRetries": 3,
+    "retryBaseDelay": 1000
+  },
+  "trading": {
+    "minBuyAmount": 0.001,
+    "maxBuyAmount": 0.01,
+    "defaultSlippage": 0.05
+  }
+}

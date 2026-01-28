@@ -1,0 +1,9 @@
+[
+    {
+        "name": "Account 1",
+        "privateKey": "YOUR_PRIVATE_KEY_HERE",
+        "proxy": "http://user:pass@ip:port",
+        "twoCaptchaApiKey": "YOUR_2CAPTCHA_API_KEY",
+        "githubCookie": "OPTIONAL_GITHUB_COOKIE"
+    }
+]
